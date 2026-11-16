@@ -1,0 +1,5 @@
+empire_pack_ci: 9139ca9f1604076cb2d4e0bdd9f1e72dfd4531ed
+files:
+  situational_awareness/network/powerview.ps1: efcc98de419810690bf88c39873d4871554eff40df9db7206a8d4108e5ec4420
+roots:
+- powershell/situational_awareness/network/powerview
