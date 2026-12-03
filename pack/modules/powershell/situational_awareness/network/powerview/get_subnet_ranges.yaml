@@ -29,10 +29,6 @@ min_language_version: '2'
 comments:
   - Uses Powerview to query AD computers
 options:
-  - name: Agent
-    description: Agent to run module on.
-    required: true
-    value: ''
   - name: IPs
     description: List the resolved individual IPs
     required: false

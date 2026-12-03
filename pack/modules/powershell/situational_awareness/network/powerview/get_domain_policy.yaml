@@ -36,10 +36,6 @@ min_language_version: '2'
 comments:
   - https://github.com/PowerShellMafia/PowerSploit/blob/dev/Recon/
 options:
-  - name: Agent
-    description: Agent to run module on.
-    required: true
-    value: ''
   - name: Policy
     description: Extract Domain or DC (domain controller) policies, or All
     required: true
