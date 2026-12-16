@@ -1,4 +1,4 @@
-# empire-pack-powershell-powerview
+# simaptic-pack-powershell-powerview
 
 PowerView AD enumeration modules (Will Schroeder)
 
